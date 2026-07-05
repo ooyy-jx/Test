@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="我的个人网页">
+  <title>欢迎来到我的网站</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav>
+    <div class="nav-container">
+      <a href="#" class="logo">MySite</a>
+      <ul class="nav-links">
+        <li><a href="#home">首页</a></li>
+        <li><a href="#about">关于</a></li>
+        <li><a href="#contact">联系</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>你好，世界！</h1>
+      <p class="subtitle">这是我的第一个公网网页，部署在 Vercel 上。</p>
+      <button id="cta-btn" class="cta-button">了解更多</button>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="container">
+      <h2>关于我</h2>
+      <p>这是一个静态网页模板，使用纯 HTML + CSS + JavaScript 构建。你可以在这里编辑和添加自己的内容。</p>
+      <div class="cards">
+        <div class="card">
+          <div class="card-icon">&#9881;</div>
+          <h3>快速部署</h3>
+          <p>推送到 GitHub 后，Vercel 会自动构建和部署。</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">&#127760;</div>
+          <h3>公网访问</h3>
+          <p>部署后获得 xxx.vercel.app 域名，全球可访问。</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">&#128260;</div>
+          <h3>自定义域名</h3>
+          <p>后续可绑定自己的域名，支持 HTTPS。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section section-dark">
+    <div class="container">
+      <h2>联系我</h2>
+      <form id="contact-form">
+        <input type="text" placeholder="你的名字" required>
+        <input type="email" placeholder="你的邮箱" required>
+        <textarea placeholder="你的留言" rows="4" required></textarea>
+        <button type="submit" class="cta-button">发送</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; <span id="year"></span> MySite. Powered by Vercel.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
